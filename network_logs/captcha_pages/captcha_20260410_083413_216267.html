@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1"
+    />
+    <noscript>
+      <meta http-equiv="refresh" content="0; url=/exhkqyad" />
+    </noscript>
+    <title>Проверка браузера...</title>
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        margin: 0;
+        background-color: white;
+        font-family: "ui-monospace", "monospace", sans-serif;
+        display: flex;
+        flex-direction: column;
+        min-height: 100vh;
+        height: 100vh;
+      }
+
+      .captcha-content {
+        width: 100%;
+        max-width: 60rem;
+        margin: 8rem auto;
+        padding: 1rem;
+        display: flex;
+        flex-direction: column;
+        flex: 1;
+        gap: 2rem;
+      }
+
+      .captcha-header {
+        font-size: 1.2rem;
+        line-height: 1.5rem;
+      }
+
+      .captcha-widget {
+        background-color: #f9f9f9;
+        border: 1px solid #d4d4d4;
+        padding: 20px 30px;
+        display: flex;
+        width: 300px;
+        height: 65px;
+        justify-content: space-between;
+      }
+
+      .captcha-brand {
+        display: inline-flex;
+        flex-direction: column;
+        text-align: right;
+      }
+
+      .captcha-footer {
+        width: 100%;
+        margin: 0 auto;
+        max-width: 60rem;
+        padding: 1rem;
+        line-height: 1.5rem;
+      }
+
+      .captcha-footer-info {
+        display: flex;
+        align-items: flex-start;
+        padding-top: 1rem;
+        margin: auto 0;
+        border-top: 1px solid #d4d4d4;
+      }
+
+      .captcha-footer-copy {
+        margin-left: 5px;
+        border: none;
+        background: transparent;
+        cursor: pointer;
+      }
+
+      .captcha-footer-span {
+        color: #7a7a7a;
+      }
+
+      #is-robot {
+        display: none;
+      }
+
+      .captcha-label {
+        position: relative;
+        padding-left: 35px;
+        display: inline-block;
+        line-height: 1.5em;
+      }
+
+      .captcha-label:before {
+        content: "";
+        cursor: pointer;
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 23px;
+        height: 23px;
+        border: 1px solid #ccc;
+        border-radius: 3px;
+        transition: all 0.3s ease;
+      }
+
+      .captcha-label:hover:before {
+        border: 1px solid #bbb;
+      }
+
+      .captcha-label.loading:after {
+        content: "";
+        position: absolute;
+        left: 5px;
+        top: 5px;
+        width: 10px;
+        height: 10px;
+        border: 2px solid transparent;
+        border-top: 2px solid #01cdcb;
+        border-radius: 50%;
+        animation: spin 1s linear infinite;
+      }
+
+      .captcha-label.checked:after {
+        content: "";
+        position: absolute;
+        left: 8px;
+        top: 3px;
+        width: 6px;
+        height: 12px;
+        border: solid white;
+        border-width: 0 2px 2px 0;
+        transform: rotate(45deg);
+        opacity: 0;
+        animation: checkmark 0.3s ease forwards;
+      }
+
+      .captcha-label.checked:before {
+        background-color: #01cdcb;
+        border-color: #01cdcb;
+      }
+
+      @media (width <=720px) {
+        .captcha-content {
+          margin-top: 4rem;
+        }
+      }
+
+      @keyframes spin {
+        0% {
+          transform: rotate(0deg);
+        }
+
+        100% {
+          transform: rotate(360deg);
+        }
+      }
+
+      @keyframes checkmark {
+        0% {
+          opacity: 0;
+          transform: scale(0) rotate(45deg);
+        }
+        100% {
+          opacity: 1;
+          transform: scale(1) rotate(45deg);
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="captcha-content">
+      <div class="captcha-header">
+        Мы хотим убедиться, что имеем дело именно с вами, а не с ботом.
+        <br />
+        Пожалуйста, пройдите проверку, чтобы получить доступ к сайту.
+      </div>
+      <div class="captcha-widget">
+        <div class="captcha-form">
+          <form name="form" method="post" action="" id="id_captcha_loaded">
+            <input
+              type="checkbox"
+              name="captcha-checkbox"
+              id="is-robot"
+              autocomplete="off"
+            />
+            <label for="is-robot" class="captcha-label">Я не робот</label>
+          </form>
+        </div>
+        <div class="captcha-brand">
+          <svg
+            width="24"
+            height="24"
+            viewBox="0 0 25 35"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M21.943 9.07473L25.7605 5.2572C25.8551 5.16245 25.9294 5.04942 25.9788 4.92499C26.0283 4.80057 26.0518 4.66737 26.048 4.53354C26.0442 4.39971 26.0132 4.26805 25.9568 4.14663C25.9004 4.0252 25.8198 3.91654 25.72 3.8273C22.6902 1.19272 18.7571 -0.164906 14.7472 0.0397124C10.7373 0.24433 6.9628 1.99526 4.21686 4.92458C1.47091 7.85389 -0.0327027 11.7335 0.0219631 15.7483C0.0766288 19.763 1.68532 23.6003 4.51001 26.4537L0.69246 30.2713C0.59786 30.366 0.523573 30.479 0.474139 30.6035C0.424705 30.7279 0.401164 30.8611 0.404951 30.9949C0.408739 31.1288 0.439784 31.2604 0.496177 31.3818C0.552569 31.5033 0.63312 31.6119 0.732927 31.7012C3.76279 34.3358 7.6959 35.6934 11.7058 35.4888C15.7157 35.2841 19.4902 33.5332 22.2361 30.6039C24.9821 27.6746 26.4857 23.7949 26.431 19.7802C26.3763 15.7655 24.7677 11.9282 21.943 9.07473ZM17.9815 14.2637C19.4222 16.0696 20.1209 18.3563 19.9358 20.659C19.7507 22.9617 18.6956 25.1074 16.985 26.6599C15.2744 28.2125 13.0367 29.0553 10.7269 29.017C8.41715 28.9787 6.20866 28.0621 4.55047 26.4537L8.42196 22.5823C8.5995 22.4055 8.70335 22.1679 8.71253 21.9175C8.72171 21.6671 8.63554 21.4226 8.47143 21.2333C6.99713 19.4308 6.27105 17.1311 6.44303 14.8088C6.61502 12.4865 7.67194 10.3188 9.39569 8.75311C11.1194 7.18743 13.3785 6.34322 15.7066 6.3947C18.0347 6.44618 20.2541 7.38942 21.907 9.02977L18.031 12.9058C17.8499 13.0824 17.7437 13.322 17.7345 13.5748C17.7253 13.8277 17.8138 14.0743 17.9815 14.2637Z"
+              fill="url(#paint0_linear_45_1088)"
+            ></path>
+            <defs>
+              <linearGradient
+                id="paint0_linear_45_1088"
+                x1="1.49285"
+                y1="39.8848"
+                x2="28.2381"
+                y2="-10.539"
+                gradientUnits="userSpaceOnUse"
+              >
+                <stop offset="0.22" stop-color="#00E9C6"></stop>
+                <stop offset="0.42" stop-color="#00DDC8"></stop>
+                <stop offset="0.72" stop-color="#01CDCB"></stop>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+      </div>
+    </div>
+    <div class="captcha-footer">
+      <div class="captcha-footer-info">
+        <div>
+          <div class="captcha-footer-span">
+            2026-04-10 03:34:10 +0000          </div>
+          <div class="captcha-footer-label">
+            Ваш IP:
+            <span class="captcha-footer-span">
+              91.233.82.211            </span>
+          </div>
+          <div class="captcha-footer-label">
+            ID запроса:
+            <span class="captcha-footer-span">
+              AYGpEhwobqM1            </span>
+          </div>
+        </div>
+        <div>
+          <button class="captcha-footer-copy" onclick="copy()">
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M16 20H8C7.20435 20 6.44129 19.6839 5.87868 19.1213C5.31607 18.5587 5 17.7956 5 17V7C5 6.73478 4.89464 6.48043 4.70711 6.29289C4.51957 6.10536 4.26522 6 4 6C3.73478 6 3.48043 6.10536 3.29289 6.29289C3.10536 6.48043 3 6.73478 3 7V17C3 18.3261 3.52678 19.5979 4.46447 20.5355C5.40215 21.4732 6.67392 22 8 22H16C16.2652 22 16.5196 21.8946 16.7071 21.7071C16.8946 21.5196 17 21.2652 17 21C17 20.7348 16.8946 20.4804 16.7071 20.2929C16.5196 20.1054 16.2652 20 16 20ZM21 8.94C20.9896 8.84813 20.9695 8.75763 20.94 8.67V8.58C20.8919 8.47718 20.8278 8.38267 20.75 8.3L14.75 2.3C14.6673 2.22222 14.5728 2.15808 14.47 2.11H14.38L14.06 2H10C9.20435 2 8.44129 2.31607 7.87868 2.87868C7.31607 3.44129 7 4.20435 7 5V15C7 15.7956 7.31607 16.5587 7.87868 17.1213C8.44129 17.6839 9.20435 18 10 18H18C18.7956 18 19.5587 17.6839 20.1213 17.1213C20.6839 16.5587 21 15.7956 21 15V9C21 9 21 9 21 8.94ZM15 5.41L17.59 8H16C15.7348 8 15.4804 7.89464 15.2929 7.70711C15.1054 7.51957 15 7.26522 15 7V5.41ZM19 15C19 15.2652 18.8946 15.5196 18.7071 15.7071C18.5196 15.8946 18.2652 16 18 16H10C9.73478 16 9.48043 15.8946 9.29289 15.7071C9.10536 15.5196 9 15.2652 9 15V5C9 4.73478 9.10536 4.48043 9.29289 4.29289C9.48043 4.10536 9.73478 4 10 4H13V7C13 7.79565 13.3161 8.55871 13.8787 9.12132C14.4413 9.68393 15.2044 10 16 10H19V15Z"
+                fill="#7a7a7a"
+              />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+    <script>
+      function copy() {
+        document.oncopy = function (event) {
+          let report = {
+            report: {
+              datetime: "2026-04-10 03:34:10 +0000",
+              ip: "91.233.82.211",
+              id: "AYGpEhwobqM1",
+            },
+          };
+          event.clipboardData.setData("text", JSON.stringify(report));
+          event.preventDefault();
+        };
+        document.execCommand("copy");
+      }
+    </script>
+    <script>
+      var captchaCheckbox = document.getElementById("is-robot");
+      var captchaLabel = document.querySelector(".captcha-label");
+      var form = document.getElementById('id_captcha_loaded');
+
+      captchaCheckbox.addEventListener("click", function (e) {
+        e.preventDefault();
+        captchaLabel.classList.add("loading");
+        setTimeout(function () {
+          captchaLabel.classList.remove("loading");
+          captchaLabel.classList.add("checked");
+          captchaCheckbox.checked = true;
+          captchaCheckbox.disabled = true;
+          setTimeout(function () {
+            form.submit();
+          }, 500);
+        }, 1500);
+      });
+    </script>
+    <script language="JavaScript" type="text/javascript" src="./sp_rotated_captcha/js/bundle.js"></script>
+  </body>
+</html>
